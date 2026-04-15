@@ -68,7 +68,7 @@ st.title("🧾 Registro de Pedidos")
 st.caption("Tela do atendente")
 
 with st.form("form_pedido"):
-    nome_cliente = st.text_input("Nome do cliente", placeholder="Ex.: João")
+    nome_cliente = st.text_input("Nome do cliente", placeholder="Ex.: Rico")
 
     st.subheader("Itens do pedido")
 
